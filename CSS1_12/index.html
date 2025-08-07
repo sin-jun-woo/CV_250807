@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- 이 문서가 HTML5 표준에 따라 작성되었음을 브라우저에 알립니다. -->
+<html lang="en">
+  <!-- HTML 문서의 최상위 요소입니다. lang="en"은 이 페이지의 주 언어가 영어임을 의미합니다. (한국어 관련 콘텐츠라면 "ko"로 변경하는 것이 좋습니다.) -->
+  <head>
+    <!-- 문서의 메타데이터(정보)를 담는 영역으로, 브라우저에 직접 표시되지 않습니다. -->
+    <meta charset="UTF-8" />
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 모바일 기기 등 다양한 화면 크기에서 페이지가 잘 보이도록 뷰포트를 설정합니다. -->
+    <title>Document</title>
+    <!-- 브라우저 탭에 표시될 페이지의 제목입니다. "벚꽃 애니메이션"처럼 구체적인 내용으로 변경하는 것이 좋습니다. -->
+
+    <!-- 외부 CSS 파일을 연결합니다. 이 파일은 벚꽃 애니메이션의 핵심 스타일과 동작을 정의할 가능성이 높습니다. -->
+    <link
+      rel="stylesheet"
+      href="https://storage.googleapis.com/codingvalley/src/CSS_12_style.css"
+    />
+    <!-- 로컬 CSS 파일을 추가로 연결합니다. 이 파일은 외부 CSS를 덮어쓰거나 추가적인 스타일을 정의하는 데 사용됩니다. -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 웹페이지에 실제로 보이는 모든 콘텐츠를 담는 영역입니다. -->
+
+    <!-- 모든 시각적 요소를 감싸는 최상위 컨테이너 div입니다. -->
+    <div>
+      <!-- 'cherry_blossom' 클래스를 가진 8개의 div 요소입니다. -->
+      <!-- 이들은 각각의 벚꽃 잎을 나타내며, CSS 애니메이션을 통해 움직일 것으로 예상됩니다. -->
+      <!-- id는 각 잎을 개별적으로 제어하거나 스타일을 다르게 적용하기 위해 사용될 수 있습니다. (예: #leaves1) -->
+      <div class="cherry_blossom" id="leaves1"></div>
+      <div class="cherry_blossom" id="leaves2"></div>
+      <div class="cherry_blossom" id="leaves3"></div>
+      <div class="cherry_blossom" id="leaves4"></div>
+      <div class="cherry_blossom" id="leaves5"></div>
+      <div class="cherry_blossom" id="leaves6"></div>
+      <div class="cherry_blossom" id="leaves7"></div>
+      <div class="cherry_blossom" id="leaves8"></div>
+
+      <!-- 중앙에 위치할 배경 또는 다른 시각적 요소를 나타내는 div들입니다. -->
+      <!-- 클래스 이름을 보아 계층적인 배경을 구성하는 것으로 보입니다. -->
+      <div class="center2"></div>
+      <div class="center1"></div>
+    </div>
+  </body>
+</html>

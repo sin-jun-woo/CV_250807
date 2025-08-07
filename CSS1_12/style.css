@@ -1,0 +1,22 @@
+/* class가 "center1"인 요소에 적용될 스타일입니다. */
+.center1 {
+  /* 배경색을 rgba(202, 203, 138, 0.7)로 설정합니다. */
+  /* rgba는 Red, Green, Blue, Alpha(투명도)를 의미합니다. */
+  /* Alpha 값이 0.7이므로 30% 투명한 연두색 계열의 배경이 됩니다. */
+  background-color: rgba(202, 203, 138, 0.7);
+}
+
+/* class가 "center2"인 요소에 적용될 스타일입니다. */
+.center2 {
+  /* 배경색을 rgb(246, 245, 199)로 설정합니다. */
+  /* rgb는 Red, Green, Blue를 의미하며, 여기서는 불투명한 연한 노란색 계열의 배경이 됩니다. */
+  background-color: rgb(246, 245, 199);
+}
+
+/* id가 "leaves1"인 요소에 적용될 스타일입니다. */
+/* HTML을 보면 8개의 벚꽃 잎(.cherry_blossom) 중 첫 번째 잎에 해당합니다. */
+#leaves1 {
+  /* 배경색을 헥스 코드(Hex Code) #ffbfca로 설정합니다. */
+  /* 이는 연한 분홍색(파스텔 핑크)을 나타냅니다. */
+  background-color: #ffbfca;
+}

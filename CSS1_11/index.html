@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- 이 문서가 HTML5 표준에 따라 작성되었음을 브라우저에 알립니다. -->
+<html lang="en">
+  <!-- HTML 문서의 최상위 요소입니다. lang="en"은 이 페이지의 주 언어가 영어임을 의미해요. (콘텐츠가 한국어이므로 "ko"로 바꾸는 것이 좋습니다.) -->
+  <head>
+    <!-- 문서의 메타데이터(정보)를 담는 영역으로, 브라우저에 직접 표시되지 않습니다. -->
+    <meta charset="UTF-8" />
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 모바일 기기 등 다양한 화면 크기에서 페이지가 잘 보이도록 뷰포트를 설정합니다. -->
+    <title>Document</title>
+    <!-- 브라우저 탭에 표시될 페이지의 제목입니다. "CSS 박스 모델"처럼 구체적인 내용으로 변경하는 것이 좋습니다. -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- 이 HTML 파일에 적용할 스타일이 정의된 외부 CSS 파일을 연결합니다. -->
+  </head>
+  <body>
+    <!-- 웹페이지에 실제로 보이는 모든 콘텐츠를 담는 영역입니다. -->
+
+    <!-- id="large"를 가진 가장 바깥쪽 상자(div)입니다. -->
+    <div id="large">
+      <!-- <span>은 주로 텍스트의 일부를 묶어 스타일을 적용할 때 사용하는 인라인(inline) 요소입니다. -->
+      <span>큰 상자</span>
+
+      <!-- "large" 상자 안에 있는 중간 크기 상자(div)입니다. id는 "middle"입니다. -->
+      <div id="middle">
+        <span>중간 상자</span>
+
+        <!-- "middle" 상자 안에 있는 가장 작은 상자(div)입니다. id는 "small"입니다. -->
+        <div id="small">
+          <span>작은 상자</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
